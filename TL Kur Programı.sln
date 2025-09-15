@@ -1,0 +1,29 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.32106.194
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TL Kur Programı", "Deneme\TL Kur Programı.csproj", "{4780FFE0-6A68-4803-8FF6-C96D8C76180D}"
+EndProject
+Project("{54435603-DBB4-11D2-8724-00A0C9A8B90C}") = "TL Kur Programı Setup", "TL Kur Programı Setup\TL Kur Programı Setup.vdproj", "{DBC117C1-9DC7-4207-890A-4DC31E64B281}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{4780FFE0-6A68-4803-8FF6-C96D8C76180D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4780FFE0-6A68-4803-8FF6-C96D8C76180D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4780FFE0-6A68-4803-8FF6-C96D8C76180D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4780FFE0-6A68-4803-8FF6-C96D8C76180D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DBC117C1-9DC7-4207-890A-4DC31E64B281}.Debug|Any CPU.ActiveCfg = Debug
+		{DBC117C1-9DC7-4207-890A-4DC31E64B281}.Release|Any CPU.ActiveCfg = Release
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {2661FDF2-A9B0-4BB1-9C2D-6BA8A6852949}
+	EndGlobalSection
+EndGlobal
